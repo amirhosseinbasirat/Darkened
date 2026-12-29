@@ -1,6 +1,10 @@
-#include <iostream>
+#include <SFML/Graphics.hpp>
+#include <SFML/Graphics/Font.hpp>
+#include <SFML/Graphics/Text.hpp>
+#include <SFML/Window/VideoMode.hpp>
+#include <SFML/Window/Window.hpp>
+#include <SFML/Window/WindowEnums.hpp>
 
 int main() {
-    std::cout << "Hello, World!\n";
     return 0;
 }

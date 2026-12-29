@@ -1,2 +1,5 @@
-build
+build/*
+assets/*
 
+neovim.json
+.cache
