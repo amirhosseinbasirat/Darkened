@@ -1,7 +1,6 @@
 cmake_minimum_required(VERSION 4.0.0)
 
 set(CMAKE_CXX_STANDARD 23)
-set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 project(darkened VERSION 0.1.0 LANGUAGES CXX)
 
@@ -14,10 +13,5 @@ FetchContent_Declare(SFML
     SYSTEM)
 FetchContent_MakeAvailable(SFML)
 
-add_executable(darkened 
-    src/main.cpp
-)
-
-target_compile_features(darkened PRIVATE cxx_std_23)
-target_link_libraries(darkened PRIVATE 
-    SFML::Graphics)
+add_subdirectory(src/utils)
+add_subdirectory(src/game)
